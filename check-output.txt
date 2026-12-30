@@ -1,0 +1,6 @@
+Four-row patches producing one prescribed phase: 502,086
+Four-row patches producing either phase: 1,004,172
+Starts forced into the two-cycle basin: 8,624,763,437,712,240
+Starts forced into the fixed-point basin: 67,652,010,016
+Certified interval for the two-cycle count: 8,624,763,437,712,240 to 18,446,744,006,057,541,600
+Probability lower bound: 0.04675494%

@@ -1,0 +1,9 @@
+256
+254
+256
+254
+'MajorityTorus.stripeNeverFixed' depends on axioms: [propext]
+'MajorityTorus.monochromeRowStep' depends on axioms: [propext]
+'MajorityTorus.stripCountExact' depends on axioms: [propext, Quot.sound]
+'MajorityTorus.twoStripeWindowsArithmetic' does not depend on any axioms
+'MajorityTorus.fixedBasinArithmetic' does not depend on any axioms
